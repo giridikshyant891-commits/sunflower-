@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Sunflower 🌻</title>
+  <style>
+    body {
+      background: #fff8dc;
+      text-align: center;
+      font-family: Arial;
+    }
+
+    h1 {
+      color: #b8860b;
+    }
+
+    .flower {
+      margin-top: 60px;
+    }
+
+    .petals {
+      font-size: 100px;
+    }
+
+    .center {
+      font-size: 60px;
+      margin-top: -95px;
+      position: relative;
+    }
+
+    .stem {
+      width: 12px;
+      height: 180px;
+      background: green;
+      margin: auto;
+    }
+
+    .leaf {
+      font-size: 45px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>My Beautiful Sunflower 🌻</h1>
+
+  <div class="flower">
+    <div class="petals">🌻</div>
+    <div class="stem"></div>
+    <div class="leaf">🌿</div>
+  </div>
+
+  <h2>You are my sunshine ❤️</h2>
+</body>
+</html>
